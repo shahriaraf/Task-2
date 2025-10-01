@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Bazaar</title>
+  <!-- Tailwind CDN (play) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Buy and sell books online"/>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center">
+  <main class="w-full max-w-3xl p-6">
+    <section class="bg-white rounded-2xl shadow p-8 mb-6">
+      <h1 id="hero-heading" class="text-3xl md:text-4xl font-bold leading-tight">
+        Quick delivery service in dhaka.
+      </h1>
+      <p class="mt-4 text-gray-600">Buy and sell books online</p>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow p-6">
+      <h2 class="font-semibold text-lg mb-2">Contact</h2>
+      <p class="text-sm"><strong>Phone:</strong> <span id="phone">01911223344</span></p>
+      <p class="text-sm mt-1"><strong>Address:</strong> <span id="address">Shop 22, New Market, Chittagong</span></p>
+    </section>
+  </main>
+
+  <script>
+    // small script to rotate words in hero heading every 2s for visual effect (optional)
+    (function(){
+      const phrases = ["Quick", "Fast", "Speedy"];
+      let i = 0;
+      const el = document.getElementById("hero-heading");
+      setInterval(()=> {
+        i = (i+1) % phrases.length;
+        el.textContent = phrases[i] + " delivery service in dhaka.";
+      }, 2500);
+    })();
+  </script>
+</body>
+</html>
